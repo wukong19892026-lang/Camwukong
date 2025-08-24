@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camera Đếm Số Lượng Thay Đổi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Đếm Quân Cờ Vây</h1>
+        <div class="camera" id="camera" style="display:none;">
+            <video id="video" autoplay></video>
+            <div id="countDisplay">
+                <div>Tổng số quân cờ: <span id="totalCount">0</span></div>
+                <div>Tổng số quân cờ mất: <span id="lostCount">0</span></div>
+                <div>Chia 4: <span id="countDivided">0</span></div>
+                <div>Số dư: <span id="countRemainder">0</span></div>
+            </div>
+            <img id="wukongImage" src="cấu_trúc_wukong/wukong.png" alt="Wukong" style="display: none;" />
+        </div>
+        <div class="login" id="loginForm">
+            <h2>Đăng Nhập</h2>
+            <input type="text" placeholder="Nhập số điện thoại, Zalo hoặc admin" id="loginInput">
+            <div class="password-container">
+                <input type="password" placeholder="Nhập mật khẩu" id="passwordInput">
+                <button type="button" id="togglePassword">Hiện</button>
+            </div>
+            <button id="loginButton">Đăng Nhập</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
